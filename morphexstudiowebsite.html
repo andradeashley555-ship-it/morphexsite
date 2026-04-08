@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Morphex | Shape the Imagination</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cyber-cobalt: #2E5BFF;
+            --deep-charcoal: #1A1A1B;
+            --safety-orange: #FF6B35;
+            --cool-slate: #8E9AAF;
+            --white: #FFFFFF;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--white);
+            color: var(--deep-charcoal);
+            scroll-behavior: smooth;
+            overflow-x: hidden; /* Prevents horizontal scroll/deformation */
+        }
+        
+        /* Utility Colors */
+        .text-orange { color: var(--safety-orange); }
+        .text-charcoal { color: var(--deep-charcoal); }
+        .text-slate { color: var(--cool-slate); }
+        
+        /* Mobile-Safe Logo Container */
+        .logo-wrapper {
+            width: 100%;
+            max-width: 320px; /* Limits size on desktop */
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .logo-wrapper img {
+            width: 100%;
+            height: auto; /* Maintains aspect ratio - no deformation */
+            display: block;
+            mix-blend-mode: multiply;
+        }
+
+        /* Responsive Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom Scrollbar for a polished look */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--white); }
+        ::-webkit-scrollbar-thumb { background: var(--cool-slate); border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-[#8E9AAF]/10">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl md:text-2xl font-bold tracking-tighter uppercase text-charcoal">
+                <span class="text-orange">Morph</span>ex
+            </div>
+            <div class="flex space-x-4 md:space-x-8 text-[10px] md:text-sm font-medium uppercase tracking-widest text-slate">
+                <a href="#about" class="hover:text-[#2E5BFF] transition-colors">About</a>
+                <a href="#vision" class="hover:text-[#2E5BFF] transition-colors">Vision</a>
+                <a href="#contact" class="hover:text-[#2E5BFF] transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-screen flex flex-col items-center justify-center text-center px-4 pt-20">
+        <div class="logo-wrapper reveal active">
+            <img src="final logo.jpg" alt="Morphex Logo">
+        </div>
+        <p class="text-lg md:text-2xl text-slate italic font-light mt-4 px-4">
+            "shape the imagination"
+        </p>
+        <div class="mt-12 w-0.5 h-16 md:h-24 bg-gradient-to-b from-[#FF6B35] to-transparent"></div>
+    </section>
+
+    <section class="max-w-4xl mx-auto px-8 py-20 md:py-32 reveal">
+        <h2 class="text-orange text-xs font-bold uppercase tracking-[0.3em] mb-6">Studio Overview</h2>
+        <p class="text-xl md:text-3xl leading-relaxed font-light text-charcoal">
+            Morphex is an emerging creative collective specializing in <span class="text-orange font-semibold">2D/3D animation</span>, character design, and digital illustration. We bridge the gap between technical execution and imaginative storytelling.
+        </p>
+    </section>
+
+    <section id="vision" class="bg-[#1A1A1B] text-white py-20 md:py-32 px-8">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 md:gap-16">
+            <div class="reveal">
+                <h3 class="text-orange font-bold uppercase mb-4 tracking-widest text-sm">Our Vision</h3>
+                <p class="text-lg md:text-xl font-light leading-relaxed opacity-90">To become a foundational hub for digital storytelling where simple shapes evolve into complex narratives.</p>
+            </div>
+            <div class="reveal">
+                <h3 class="text-[#2E5BFF] font-bold uppercase mb-4 tracking-widest text-sm">Our Mission</h3>
+                <p class="text-lg md:text-xl font-light leading-relaxed opacity-90">To provide high-quality, accessible animation while continuously experimenting with new styles and digital techniques.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="max-w-6xl mx-auto px-8 py-20 md:py-32">
+        <div class="space-y-20">
+            <div class="reveal">
+                <h2 class="text-2xl md:text-3xl font-bold mb-8 text-charcoal">Built on Foundations</h2>
+                <div class="grid md:grid-cols-2 gap-8 md:gap-12 text-slate leading-relaxed">
+                    <p>We are a group of passionate students from <span class="text-charcoal font-medium">Gordon College</span> pursuing a BS in Entertainment and Multimedia Computing.</p>
+                    <p>Based in Olongapo City, we believe that every great project starts with a solid foundation. We work together to turn simple concepts into engaging visual experiences.</p>
+                </div>
+            </div>
+
+            <div class="reveal border-t border-[#8E9AAF]/20 pt-16">
+                <h2 class="text-2xl md:text-3xl font-bold mb-8 text-charcoal">Identity & Symbolism</h2>
+                <div class="grid lg:grid-cols-[1fr,2fr] gap-8 md:gap-12">
+                    <div class="border-l-4 border-orange p-6 md:p-8 bg-[#f9fafb]">
+                        <p class="italic text-base md:text-lg text-charcoal leading-snug">"Our logo is designed with simple, geometric building blocks to represent our studio's focus on solid creative foundations."</p>
+                    </div>
+                    <div class="text-slate space-y-4 text-sm md:text-base leading-relaxed">
+                        <p>The bold <span class="text-orange font-bold">orange base</span> provides stability, while the central <span class="text-[#2E5BFF] font-bold">blue eye</span> symbolizes our unique vision.</p>
+                        <p>The <span class="text-charcoal font-bold">white pencil tip</span> pointing upward highlights our passion for growth and reaching new heights in illustration.</p>
+                        <p>The name <span class="text-charcoal font-bold">Morphex</span> reflects our identity as an entry-level studio that values clarity, combining "morphing" with a creative "nexus."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-[#1A1A1B] py-16 px-8 text-white">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-xl md:text-2xl font-bold mb-8">Ready to Morph your Ideas?</h2>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-8 mb-12">
+                <a href="mailto:MorphexStudio@gmail.com" class="text-orange hover:text-white transition-colors break-all text-sm md:text-lg">MorphexStudio@gmail.com</a>
+                <span class="hidden md:block text-slate">|</span>
+                <span class="text-slate text-sm md:text-lg">09687402099</span>
+            </div>
+            <p class="text-[10px] text-slate uppercase tracking-[0.2em]">© 2026 Morphex Studio | Olongapo City</p>
+        </div>
+    </footer>
+
+    <script>
+        // Reveal animation observer
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
